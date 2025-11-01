@@ -97,6 +97,9 @@ body {
 	/* height: 100%; */					/* Commented, because it conflict with overflow-x: hidden - appear second scrollbar while tooltip is display in the Booked plugin */
 }
 
+a{
+    text-decoration: none !important;
+}
 
 
 /* 2. Default tag's settings

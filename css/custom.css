@@ -75,7 +75,7 @@
 	background-position:50% 50%;
 }
 .bg2 {
-	background-image:url(../images/3000x2000.png); 
+	background-image:url(../images/lanscape-bg.png);
 	background-position:50% 50%;
 }
 
@@ -860,14 +860,7 @@
 	border-bottom-width: 3px ;
 	border-left-width: 3px ;
 	padding-top: 1em ;
-	border-left-color: #009f3b ;
-	border-left-style: solid ;
-	border-right-color: #009f3b ;
-	border-right-style: solid ;
-	border-top-color: #009f3b ;
-	border-top-style: solid ;
-	border-bottom-color: #009f3b ;
-	border-bottom-style: solid ;
+    border: 3px solid #572f13;
 }
 .vc_custom_1456148496405 {
 	border-top-width: 2px ;

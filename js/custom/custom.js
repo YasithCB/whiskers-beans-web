@@ -330,7 +330,7 @@ function initRevSlider() {
 				jsFileLocation: "//hotcoffee.themerex.net/wp-content/plugins/revslider/public/assets/js/",
 				sliderLayout: "auto",
 				dottedOverlay: "none",
-				delay: 9000,
+				delay: 3200,
 				navigation: {
 					keyboardNavigation: "off",
 					keyboard_direction: "horizontal",

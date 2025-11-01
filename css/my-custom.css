@@ -1,0 +1,56 @@
+.shop-item-title {
+    font-size: 1em !important;
+    line-height: 2em !important;
+    letter-spacing: 2px !important;
+}
+
+.hover-color-green:hover {
+    color: #1B5849 !important;
+}.hover-color-red:hover {
+    color: #8F3E2F !important;
+}.hover-color-pink:hover {
+    color: #CD817A !important;
+}.hover-color-brown:hover {
+    color: #331F11 !important;
+}
+
+
+/* SOCIAL ICONS ----------------------------------------------------------------------------------- */
+.socials {
+    display: flex;
+    gap: 15px; /* spacing between icons */
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background: #f0f0f0;
+    border-radius: 12px; /* modern rounded square */
+    color: #555;
+    font-size: 22px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social:hover {
+    color: #fff;
+    transform: translateY(-5px) scale(1.1);
+}
+
+/* Individual colors on hover */
+.social.facebook:hover { background: #1877f2; }
+.social.instagram:hover { background: #e4405f; }
+.social.tiktok:hover { background: #000000; color: #fff; }
+.social.whatsapp:hover { background: #25d366; }
+
+/* Optional: smooth shadow effect */
+.social:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+/* SOCIAL ICONS ----------------------------------------------------------------------------------- */

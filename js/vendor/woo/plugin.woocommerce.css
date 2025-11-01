@@ -2,7 +2,7 @@
 ------------------------------------------------------------------------------------ */
 
 /* Content and Sidebar */
-.woocommerce.sidebar_show .content { width: 840px; }
+.woocommerce.sidebar_show .content { width: 100%; }
 .woocommerce .sidebar { 			 width: 300px; }
 
 /* Fullwide or Fullscreen with sidebar */

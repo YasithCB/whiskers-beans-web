@@ -18,7 +18,7 @@ h2 {
 	font-family: al_nevrada;
 	font-size: 1.667em;
 	font-weight: 600;
-	line-height: 1.7em;
+	line-height: 1.7em !important;
 	margin-top: 0.6667em;
 	margin-bottom: 0.4em
 }
@@ -43,9 +43,9 @@ h4 {
 
 h5 {
 	font-family: al_nevrada;
-	font-size: 0.889em;
+	font-size: 1.5em !important;
 	font-weight: 600;
-	line-height: 1.3em;
+	line-height: 2.2em !important;
 	margin-top: 1.2em;
 	margin-bottom: 0.6em
 }
@@ -1095,7 +1095,7 @@ input[type="reset"],
 input[type="button"],
 button,
 .sc_button.sc_button_style_filled {
-	color: #009f3b
+	color: #453e3c
 }
 
 input[type="submit"],
@@ -1113,7 +1113,7 @@ input[type="button"]:hover {
 
 button:after,
 .sc_button:after {
-	border-color: #009f3b
+	border-color: #d5dedf
 }
 
 button.sc_button_style_style:hover,
@@ -1357,15 +1357,15 @@ figure figcaption,
 
 .sc_services_style_services-5 .sc_icon:hover,
 .sc_services_style_services-5 a:hover .sc_icon {
-	background-color: #009f3b
+	background-color: #CD817A
 }
 
 .sc_scroll_controls_wrap a {
-	background-color: #009f3b
+	background-color: #CD817A
 }
 
 .sc_scroll_controls_type_side .sc_scroll_controls_wrap a {
-	background-color: rgba(0, 159, 59, 0.8)
+	background-color: #CD817A
 }
 
 .sc_scroll_controls_wrap a:hover {
@@ -1373,7 +1373,7 @@ figure figcaption,
 }
 
 .sc_scroll_bar .swiper-scrollbar-drag:before {
-	background-color: #009f3b
+	background-color: #CD817A
 }
 
 .sc_skills_pie.sc_skills_compact_off .sc_skills_style_1 .sc_skills_total,
@@ -1388,48 +1388,48 @@ figure figcaption,
 .sc_skills_counter .sc_skills_item:hover .sc_skills_icon {}
 
 .sc_skills_counter .sc_skills_item .sc_skills_count .sc_skills_total {
-	color: #009f3b
+	color: #CD817A
 }
 
 .sc_skills_bar .sc_skills_item .sc_skills_count {
-	border-color: #009f3b
+	border-color: #CD817A
 }
 
 .sc_skills_bar .sc_skills_item .sc_skills_count,
 .sc_skills_counter .sc_skills_item.sc_skills_style_3 .sc_skills_count,
 .sc_skills_counter .sc_skills_item.sc_skills_style_4 .sc_skills_count,
 .sc_skills_counter .sc_skills_item.sc_skills_style_4 .sc_skills_info {
-	background-color: #009f3b
+	background-color: #CD817A
 }
 
 .sc_testimonials.sc_slider_swiper .sc_slider_pagination_wrap .swiper-pagination-bullet-active,
 .sc_testimonials.sc_slider_swiper .sc_slider_pagination_wrap span:hover {
-	border-color: #009f3b;
-	background-color: #009f3b
+	border-color: #CD817A;
+	background-color: #CD817A
 }
 
 .sc_slider_swiper .sc_slider_info {
-	background-color: rgba(0, 159, 59, 0.8) 
+	background-color: #CD817A
 }
 
 .sc_slider_pagination_over .sc_slider_pagination_wrap span:hover,
 .sc_slider_pagination_over .sc_slider_pagination_wrap .swiper-pagination-bullet-active {
-	border-color: #009f3b;
-	background-color: #009f3b
+	border-color: #CD817A;
+	background-color: #CD817A
 }
 
 .sc_socials.sc_socials_type_icons a:hover,
 .scheme_dark .sc_socials.sc_socials_type_icons a:hover,
 .scheme_light .sc_socials.sc_socials_type_icons a:hover {
-	background-color: #009f3b;
-	border-color: #009f3b;
+	background-color: #CD817A;
+	border-color: #CD817A;
 	color: #fff
 }
 
 .sc_tabs.sc_tabs_style_1 .sc_tabs_titles li.ui-state-active a,
 .sc_tabs.sc_tabs_style_1 .sc_tabs_titles li.sc_tabs_active a,
 .sc_tabs.sc_tabs_style_1 .sc_tabs_titles li a:hover {
-	color: #009f3b
+	color: #CD817A
 }
 
 .sc_tabs.sc_tabs_style_1 .sc_tabs_titles li.ui-state-active a:after,
@@ -1711,7 +1711,7 @@ body .booked-modal .bm-window p.appointment-title,
 }
 
 .contacts_wrap .logo img {
-	height: 90px
+	height: 180px
 }
 
 img.wp-smiley,

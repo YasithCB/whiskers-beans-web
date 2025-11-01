@@ -226,7 +226,7 @@ button:after,
     position: absolute;
     display: block;
     content: '';
-    border: 2px solid #009f3b;
+    border: 2px solid #d5dedf;
     height: 100%;
     width: 100%;
     left: -4px;
@@ -1674,6 +1674,7 @@ a:hover .sc_icon.sc_icon_shape_square:after {
 -------------------------------------------------------------- */
 .sc_image {
 	overflow:hidden;
+    height: 30vh;
 }
 figure figcaption,
 .sc_image figcaption {
@@ -4304,12 +4305,12 @@ body.sidebar_hide .sc_recent_news_style_news-announce .post_size_small { height:
 	margin-right:auto;
 }
 .sc_title.sc_title_big {
-    text-transform: none;
-    font-size: 5.278em;
+    text-transform: uppercase;
+    font-size: 2.4em;
     font-weight: 600;
-    line-height: 1.13em;
-    margin-bottom: 0.4em;
+    line-height: 2.4em;
     margin-top: 0.4em;
+    letter-spacing: 6px;
 }
 .sc_title.sc_title_style {
     text-transform: none;
