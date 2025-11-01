@@ -1,12 +1,4 @@
 @charset 'utf-8';
-/*
-Project:		Hot Coffee HTML
-Version:		1.0.1
-Last change:	20/12/2017
-Assigned to:	Themerex
-Primary use:	Corporate
-*/
-
 
 /* TABLE OF CONTENTS:
 
@@ -4614,7 +4606,7 @@ blockquote cite {
 	background-color: transparent !important;
 }
 
-/* Widget: Hot Coffee Advertisement */
+/* Widget: Advertisement */
 .widget_area .widget_advert .image_wrap {
 	overflow:hidden;
 	display:block;
@@ -4622,7 +4614,7 @@ blockquote cite {
 }
 
 
-/* Widget: Hot Coffee Flickr */
+/* Widget: Flickr */
 .widget_area .widget_flickr {
 	overflow:hidden;
 }
@@ -4644,13 +4636,13 @@ blockquote cite {
 }
 
 
-/* Widget: Hot Coffee Logo and Socials */
+/* Widget: Logo and Socials */
 .widget_area .widget_socials .sc_socials {
 	margin-top:0.1em;
 }
 
 
-/* Widget: Hot Coffee Twitter */
+/* Widget: Twitter */
 .widget_area .widget_twitter ul li {
 	padding-left:1.5em;
 }
